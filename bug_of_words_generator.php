@@ -70,7 +70,6 @@ class InputSimilarity {
             if ($sumPowA > 0 && $sumPowB > 0) {
                 $sim_top[$key] = round($sumAB / (sqrt($sumPowA) * sqrt($sumPowB)), 2);
             }
-            $k = $key+1;
         }
 
         return ($sim_top);  
