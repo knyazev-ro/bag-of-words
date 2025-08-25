@@ -110,7 +110,11 @@
 
 
     <?php
-    require_once 'bug_of_words_generator.php';
+
+    use Knyaz\BagOfWords\InputSimilarity;
+    use Knyaz\BagOfWords\Matrix;
+
+    require __DIR__ . '/vendor/autoload.php';
 
     $data = [
         "Hello world! This is a simple bag of words example.",
@@ -163,6 +167,7 @@
         }
 
         echo "</tbody></table>";
+        unset($_POST['user_input']);
     }
     ?>
 </body>

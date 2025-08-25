@@ -1,0 +1,15 @@
+{
+    "name": "knyaz/bag-of-words",
+    "autoload": {
+        "psr-4": {
+            "Knyaz\\BagOfWords\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "KRI",
+            "email": "knyazevseven@gmail.com"
+        }
+    ],
+    "require": {}
+}
